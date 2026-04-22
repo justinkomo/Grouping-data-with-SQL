@@ -106,7 +106,7 @@ print("=== Step 7: Hungry dogs aged 2–7 (alphabetical) ===")
 print(df_hungry_ages, "\n")
 
 # Step 8 – 4 oldest dogs, sorted alphabetically by breed
-df_4_oldest_dogs = pd.read_sql("""
+df_4_oldest = pd.read_sql("""
 SELECT name, age, breed
 FROM (
     SELECT name, age, breed
@@ -117,7 +117,7 @@ FROM (
 ORDER BY breed ASC;
 """, conn2)
 print("=== Step 8: 4 oldest dogs sorted by breed ===")
-print(df_4_oldest_dogs, "\n")
+print(df_4_oldest, "\n")
 
 
 # =============================================================================
